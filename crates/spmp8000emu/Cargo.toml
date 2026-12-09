@@ -1,0 +1,21 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "spmp8000emu"
+version.workspace = true
+edition.workspace = true
+description = "SPMP8000 standalone emulator (minifb window + CLI)"
+license.workspace = true
+
+[[bin]]
+name = "spmp8000-emu"
+path = "src/main.rs"
+
+[dependencies]
+spmp8000emu-core.workspace = true
+anyhow.workspace = true
+log.workspace = true
+clap = { version = "4", features = ["derive"] }
+minifb.workspace = true
+gilrs.workspace = true
+env_logger = "0.11"
+cpal.workspace = true
